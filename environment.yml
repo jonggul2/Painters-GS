@@ -1,0 +1,26 @@
+name: painters_gs
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip=22.3.1
+  - ninja
+  - gcc_linux-64=11
+  - gxx_linux-64=11
+  - cuda-version=12.9
+  - cuda-nvcc
+  - cuda-cudart-dev
+  - cuda-cccl
+  - pytorch=2.8.0=cuda129*
+  - torchvision=0.23.0
+  - pytorch_scatter
+  - pillow=12.3.0
+  - plyfile
+  - tqdm
+  - scikit-learn>=1.6
+  - colorama
+  - matplotlib-base
+  - pip:
+    - opencv-python
+    - painters/cuda

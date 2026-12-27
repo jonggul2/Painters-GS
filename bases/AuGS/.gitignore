@@ -1,0 +1,11 @@
+*.pyc
+*.pyd
+*.egg
+.vscode
+output
+build
+diff_rasterization/dist
+tensorboard_3d
+screenshots
+eval
+*.egg-info/

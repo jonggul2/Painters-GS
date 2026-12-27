@@ -1,0 +1,117 @@
+{
+ "MipSplatting": {
+  "repo": "https://github.com/autonomousvision/mip-splatting",
+  "commit": "dda02ab5ecf45d6edb8c540d9bb65c7e451345a9",
+  "imports": {
+   "diff_gaussian_rasterization": "painters_kernels.MipSplatting"
+  }
+ },
+ "GaussianSplatting": {
+  "repo": "https://github.com/graphdeco-inria/gaussian-splatting",
+  "commit": "06630f48a6ebf6d23495fd1bcfa7c019da95a31c",
+  "submodules": {
+   "submodules/diff-gaussian-rasterization": {
+    "repo": "https://github.com/graphdeco-inria/diff-gaussian-rasterization",
+    "commit": "9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0"
+   },
+   "submodules/fused-ssim": {
+    "repo": "https://github.com/rahul-goel/fused-ssim",
+    "commit": "1272e21a282342e89537159e4bad508b19b34157"
+   },
+   "submodules/simple-knn": {
+    "repo": "https://gitlab.inria.fr/bkerbl/simple-knn",
+    "commit": "86710c2d4b46680c02301765dd79e465819c8f19"
+   }
+  },
+  "imports": {
+   "diff_gaussian_rasterization": "painters_kernels.GaussianSplatting"
+  }
+ },
+ "StudentSplattingScooping": {
+  "repo": "https://github.com/realcrane/3D-student-splatting-and-scooping",
+  "commit": "33a70d327d7d36dbe1ff90d84125ed7f5f8b68fe",
+  "imports": {
+   "diff_t_rasterization": "painters_kernels.StudentSplattingScooping"
+  }
+ },
+ "MCMC3DGS": {
+  "repo": "https://github.com/ubc-vision/3dgs-mcmc",
+  "commit": "491e17ab3e78f74b79fac78c27ab130451a39a10",
+  "submodules": {
+   "submodules/diff-gaussian-rasterization": {
+    "repo": "https://github.com/shakibakh/diff-gaussian-rasterization",
+    "commit": "1761eb93b8b9bfebec9fbf06af4654583c2b1ddb"
+   },
+   "submodules/simple-knn": {
+    "repo": "https://gitlab.inria.fr/bkerbl/simple-knn",
+    "commit": "44f764299fa305faf6ec5ebd99939e0508331503"
+   }
+  },
+  "imports": {
+   "diff_gaussian_rasterization": "painters_kernels.MCMC3DGS"
+  }
+ },
+ "ResGS": {
+  "repo": "https://github.com/yanzhelyu/ResGS",
+  "commit": "9db156878487c70cc740ff3f8eb00e4cba927185",
+  "imports": {
+   "diff_gaussian_rasterization_abs": "painters_kernels.ResGS"
+  }
+ },
+ "DBS": {
+  "repo": "https://github.com/RongLiu-Leo/beta-splatting",
+  "commit": "431d575c5080d996348140644da8b636b0324878",
+  "imports": {
+   "gsplat": "painters_kernels.DBS",
+   "viser": "painters.methods.DBS.absent",
+   "nerfview": "painters.methods.DBS.absent",
+   "plas": "painters.methods.DBS.absent",
+   "imageio": "painters.methods.DBS.absent",
+   "turtle": "painters.methods.DBS.absent"
+  }
+ },
+ "IBGS": {
+  "repo": "https://github.com/HoangChuongNguyen/ibgs",
+  "commit": "269ad01c98b84616d9e66acb1303b847961ebe4a",
+  "imports": {
+   "diff_plane_rasterization": "painters_kernels.IBGS",
+   "pytorch3d": "painters.methods.IBGS.pytorch3d"
+  }
+ },
+ "ScaffoldGS": {
+  "repo": "https://github.com/city-super/Scaffold-GS",
+  "commit": "59c833b56bbbf510f3f64d40f81721995caced66",
+  "imports": {
+   "diff_gaussian_rasterization": "painters_kernels.residual",
+   "einops": "painters.residual.absent",
+   "jaxtyping": "painters.residual.absent",
+   "laspy": "painters.residual.absent"
+  }
+ },
+ "AuGS": {
+  "repo": "https://github.com/XiaoXinyyx/AuGS_Code",
+  "commit": "57cca0059cf6ae18bfac41d20316d3a39c27a129",
+  "submodules": {
+   "submodules/fused-ssim": {
+    "repo": "https://github.com/rahul-goel/fused-ssim",
+    "commit": "98126b7781f9e563234c92d2bf08ee0994f4f175"
+   },
+   "submodules/simple-knn": {
+    "repo": "https://gitlab.inria.fr/bkerbl/simple-knn",
+    "commit": "86710c2d4b46680c02301765dd79e465819c8f19"
+   },
+   "submodules/wpca": {
+    "repo": "https://github.com/XiaoXinyyx/wpca",
+    "commit": "4f7b4d5144571b4ff91dc8d28618516277586486"
+   }
+  },
+  "imports": {
+   "diff_gaussian_2d_rasterization": "painters_kernels.AuGS2D",
+   "gsplat": "painters_kernels.AuGS",
+   "wpca": "painters.methods.AuGS.wpca",
+   "open3d": "painters.methods.AuGS.absent",
+   "OpenEXR": "painters.methods.AuGS.absent",
+   "Imath": "painters.methods.AuGS.absent"
+  }
+ }
+}
